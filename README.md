@@ -1,0 +1,2 @@
+# Regedit
+Reglock
